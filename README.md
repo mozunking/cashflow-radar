@@ -1,5 +1,6 @@
 # 🔍 CAD - Capital Anomaly Detection
 
+[![CI](https://github.com/mozunking/cashflow-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/mozunking/cashflow-radar/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.11+-green.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.35+-red.svg)](https://streamlit.io/)
