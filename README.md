@@ -9,6 +9,10 @@
 > Detects hidden anomalies, circular fund transfers, and high-frequency trading patterns
 > that rule-based systems cannot find.
 
+<p align="center">
+  <img src="assets/pipeline.svg" alt="CAD pipeline: ingest → quality check → feature factory → model pool → fusion → explainer → console and API" width="920">
+</p>
+
 ## ✨ Features
 
 - **🔬 Multi-Model Detection**: IForest, LOF, and Graph-based anomaly detection
